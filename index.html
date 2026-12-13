@@ -4,7 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CashFlow Credit · Pitch Site</title>
+<meta name="description" content="Investor and jury site for CashFlow Credit, an RBI-compliant GST, UPI and ULI cashflow underwriting and co-lending platform for Indian MSMEs.">
 <meta name="claude:search" content="Investor and jury site for CashFlow Credit, an RBI-compliant GST, UPI and ULI cashflow underwriting and co-lending platform for Indian MSMEs. Covers the MSME credit gap, digital credit rails, CGTMSE guarantees, a live underwriting engine, co-lending stress tests, 36-month unit economics, a regulatory matrix, a risk register and a sourced data registry. Illustrative figures; not a credit decision.">
+<link rel="canonical" href="https://abhi063-gif.github.io/Cashflow_Credit/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CashFlow Credit · Pitch Site">
+<meta property="og:description" content="RBI-compliant GST, UPI and ULI cashflow underwriting and co-lending platform for Indian MSMEs. Live underwriting engine, CGTMSE guarantees, co-lending stress tests and 36-month unit economics.">
+<meta property="og:url" content="https://abhi063-gif.github.io/Cashflow_Credit/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2310B981'/%3E%3Cstop offset='100%25' stop-color='%230EA5E9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%230B1221'/%3E%3Ccircle cx='16' cy='16' r='8' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#0B1221;--ind:#4F46E5;--vio:#7C3AED;--emd:#10B981;--tea:#14B8A6;--sky:#0EA5E9;--amb:#F59E0B;--ros:#F43F5E;--bg:#F5F7FD;--line:#E4E8F5;--mut:#64748B;--txt:#1E293B}
@@ -376,7 +386,7 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
     requestAnimationFrame(step);
   }
   io.unobserve(el);
-}), {threshold: 0.25});
+}), {threshold: 0.1});
 document.querySelectorAll('.rv, .cnt').forEach(el => io.observe(el));
 window.addEventListener('scroll', () => {
   const h = document.documentElement;
